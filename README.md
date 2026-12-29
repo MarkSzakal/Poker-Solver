@@ -2,7 +2,7 @@
 
 A fast poker hand evaluator, equity calculator and decision helper for
 No-Limit Texas Hold'em, with a desktop UI and a console mode.
-
+![Poker solver screenshot](poker-solver.png)
 ## Features
 
 - **Graphical UI** (`PokerSolverUI`): click cards to deal your hand and the
